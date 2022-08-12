@@ -1,1 +1,1 @@
-About the language
+* [About the language](language)
