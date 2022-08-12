@@ -1,1 +1,1 @@
-Welcome to the jWebAppTester wiki!
+About the language
