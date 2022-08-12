@@ -1,7 +1,7 @@
 # English
-* [Install] (install)
+* [Install](install)
 * [Syntax of the script files](syntax)
 
 # Español
-* [Instalación] (install)
+* [Instalación](install)
 * [Sintaxis de los archivos de comandos](syntax)
