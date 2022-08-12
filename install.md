@@ -1,6 +1,6 @@
 ## English
 
-WebAppTester 0.3.7a-SNAPSHOT: Tester for online forms
+WebAppTester: Tester for online forms
 This program uses Selenium to open a web browser and run user-written commands.
 
 ### Compilation
@@ -16,7 +16,7 @@ Once the program is run for the first time, it will create some sample scripts a
 These files are created in the folder *scripts*
 
 ## Español
-WebAppTester V0.0.3: Probador de formularios online
+WebAppTester: Probador de formularios online
 El programa utiliza Selenium para abrir un navegador web y ejecuta en íél, comandos escritos por el usuario.
 
 ### Compilación
